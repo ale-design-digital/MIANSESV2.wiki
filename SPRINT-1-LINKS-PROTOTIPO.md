@@ -36,5 +36,11 @@ https://xd.adobe.com/view/18806416-db3a-42e0-a27c-e1ad8f6cc122-4dd3/?fullscreen
  
 
 FLUJO REDIRECCION MIERCOLES 27
+ 
+
+JUEVES 28 DE ENERO
+ENALCE A PROTITPO SIN LA PABTALLA UNIFCADA DE TABAS DE 3 EN 1
+MIANSE SV2 X
+https://xd.adobe.com/view/a475e89b-16ce-44af-b429-d06ffd6575ae-f126/?fullscreen
 
 PARA AHCER
