@@ -43,4 +43,7 @@ ENALCE A PROTITPO SIN LA PABTALLA UNIFCADA DE TABAS DE 3 EN 1
 MIANSE SV2 X
 https://xd.adobe.com/view/a475e89b-16ce-44af-b429-d06ffd6575ae-f126/?fullscreen
 
-PARA AHCER
+PROTOTIPOENLACE
+REDIRECCION
+https://xd.adobe.com/view/8d8578bc-e148-45a4-80b8-46a5572eed66-d8d6/?fullscreen
+
